@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Control Flow Example</title>
+</head>
+
+<body>
+
+    <h2>JavaScript Control Flow Statements</h2>
+
+    <h3>FOR Loop Output:</h3>
+    <p id="forLoop"></p>
+
+    <h3>WHILE Loop Output:</h3>
+    <p id="whileLoop"></p>
+
+    <h3>DO-WHILE Loop Output:</h3>
+    <p id="doWhileLoop"></p>
+
+
+    <script>
+
+        // FOR LOOP
+        let forText = "";
+        for (let i = 1; i <= 5; i++) {
+            forText += "For Loop Count: " + i + "<br>";
+        }
+        document.getElementById("forLoop").innerHTML = forText;
+
+
+        // WHILE LOOP
+        let j = 1;
+        let whileText = "";
+        while (j <= 5) {
+            whileText += "While Loop Count: " + j + "<br>";
+            j++;
+        }
+        document.getElementById("whileLoop").innerHTML = whileText;
+
+
+        // DO-WHILE LOOP
+        let k = 1;
+        let doText = "";
+        do {
+            doText += "Do-While Loop Count: " + k + "<br>";
+            k++;
+        } while (k <= 5);
+
+        document.getElementById("doWhileLoop").innerHTML = doText;
+
+    </script>
+
+</body>
+
+</html>

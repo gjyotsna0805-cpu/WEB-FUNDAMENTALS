@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Container Properties Example</title>
+    <style>
+        /* General body and text styles */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: whitesmoke;
+            text-align: center;
+        }
+
+        /* Styles for the main flex container */
+        .container {
+            /* Flexbox declaration */
+            display: flex;
+
+            /* Basic container styling */
+            min-height: 200px;
+            border: 3px solid solid red;
+            /* Note: 'solid solid red' is redundant, but transcribed as seen */
+            background-color: lightgray;
+            margin: 20px;
+            padding: 10px;
+
+            /* Flex Container Properties being demonstrated */
+            justify-content: space-around;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        /* Styles for the individual flex items */
+        .box {
+            background-color: tomato;
+            color: white;
+            width: 100px;
+            height: 50px;
+            margin: 5px;
+            display: flex;
+            /* Makes the text inside the box centerable */
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Flexbox Container Properties Demonstration</h1>
+
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+
+</body>
+
+</html>

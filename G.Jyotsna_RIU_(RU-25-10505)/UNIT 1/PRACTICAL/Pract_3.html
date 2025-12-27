@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HTML Table Layout</title>
+    <style>
+        /* Styles for the table layout */
+        table {
+            width: 80%;
+            /* Table takes up 80% of the container width */
+            border-collapse: collapse;
+            /* Removes double borders */
+            margin: 20px auto;
+            /* Centers the table horizontally with vertical spacing */
+            font-family: Arial, sans-serif;
+        }
+
+        caption {
+            font-size: 1.5em;
+            /* Larger font size for the caption */
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        td,
+        th {
+            border: 1px solid #333;
+            /* Darker border for cells */
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Specific styling for the header row cells (th) */
+        th {
+            background-color: #f2f2f2;
+            /* Light grey background for headers */
+        }
+
+        /* Utility class to align text to the left */
+        .left-align {
+            text-align: left;
+        }
+
+        /* Utility class to align text to the right */
+        .right-align {
+            text-align: right;
+        }
+
+        /* General body styles */
+        body {
+            /* If no other background is set, this is a fallback */
+            background-color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <caption>MY TIMETABLE</caption>
+        <thead>
+            <tr>
+                <th colspan="4">Work Hours</th>
+            </tr>
+            <tr>
+                <th>TASKS</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td class="left-align">MORNING ROUTINE</td>
+                <td>7AM - 9AM</td>
+                <td>7AM - 9AM</td>
+                <td>7AM - 9AM</td>
+            </tr>
+            <tr>
+                <td class="left-align">COLLEGE HOURS</td>
+                <td>9AM - 4PM</td>
+                <td>9AM - 4PM</td>
+                <td>9AM - 4PM</td>
+            </tr>
+            <tr>
+                <td class="left-align">NIGHT ROUTINE</td>
+                <td>8PM - 10PM</td>
+                <td>8PM - 10PM</td>
+                <td>8PM - 10PM</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" class="right-align">The schedule is subject to change.</td>
+                <td rowspan="2" class="right-align">The schedule is subject to change.</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>

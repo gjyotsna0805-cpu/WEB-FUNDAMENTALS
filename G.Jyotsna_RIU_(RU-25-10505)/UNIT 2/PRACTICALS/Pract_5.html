@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Div and Span Layout</title>
+    <style>
+        /* Universal reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 1em;
+            background-color: #6b0f0f;
+        }
+
+        /* Layout using divs */
+        .container {
+            width: 90%;
+            margin: auto;
+            background-color: white;
+            padding: 1em;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header,
+        .footer {
+            background-color: #00cc55;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+
+        .content {
+            padding: 1em;
+        }
+
+        /* Styling span for inline emphasis */
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>My Simple Page</h1>
+        </div>
+
+        <div class="content">
+            <p><b>Welcome to my webpage.</b></p>
+            <br>
+            <p>This is a <span class="highlight">highlighted</span> word using a span element.
+            </p><br>
+            <p>Divs are used for layout blocks like header, content, and footer.</p>
+            <br>
+            <p>Hello everyone, I am G.Jyotsna.</p>
+            <br>
+            <p> I am studying B.Tech in CSE at Rungta International skill suniversity.</p>
+            <br>
+            <p> I passionate in web development and love working on creative projects that make a difference.</p>
+            <br>
+            <p>In my free time, I enjoy reading , coding. I always look forward to
+                learning new things and growing both personally and professionally.v</p><br>
+
+            <p><b>My Hobbies</b></p><br>
+
+            <p>reading</p><br>
+
+            <p>dancing</p><br>
+
+            <p>watchung movies</p><br>
+            <p><b>Projects</b></p><br>
+            <p>Smart India hackathon </p><br>
+            <p>Pechacks</p><br>
+        </div>
+
+        <div class="footer">
+            <p>Designed by G.Jyotsna</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
